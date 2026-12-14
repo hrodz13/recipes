@@ -16,6 +16,8 @@ A personal collection of repeatable, enjoyable household recipes. Keep it simple
 | Recipe | Status |
 | --- | --- |
 | [Lavender French 75](cocktails/lavender-french-75.md) | Imported; tasting not confirmed |
+| [Old Fashioned](cocktails/old-fashioned.md) | Experiment 1 taste-tested; next trial planned |
+| [Margarita](cocktails/margarita.md) | Three trials; individual favorites established |
 
 ## Conventions
 
