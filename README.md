@@ -23,7 +23,7 @@ A personal collection of repeatable, enjoyable household recipes. Keep it simple
 
 | Recipe | Status |
 | --- | --- |
-| [Birria de Res](main-dishes/birria.md) | Imported; missing spice quantities to confirm |
+| [Birria de Res](main-dishes/birria.md) | V1.1 restored and refined; household validation pending |
 | [Steak Fajitas](main-dishes/steak-fajitas.md) | Imported; source linked |
 | [Chicken Fettuccine Alfredo](main-dishes/chicken-fettuccine-alfredo.md) | Sauce recorded; chicken and pasta quantities pending |
 | [Reverse-Seared Steak](main-dishes/steak.md) | Household method recorded; final temperature to confirm |
