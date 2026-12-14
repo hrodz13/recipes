@@ -19,6 +19,12 @@ A personal collection of repeatable, enjoyable household recipes. Keep it simple
 | [Old Fashioned](cocktails/old-fashioned.md) | Experiment 1 taste-tested; next trial planned |
 | [Margarita](cocktails/margarita.md) | Three trials; individual favorites established |
 
+## Main dishes
+
+| Recipe | Status |
+| --- | --- |
+| [Birria de Res](main-dishes/birria.md) | Imported; missing spice quantities to confirm |
+
 ## Conventions
 
 - Record ingredient weights in grams when practical.
