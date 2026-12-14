@@ -11,6 +11,12 @@ A personal collection of repeatable, enjoyable household recipes. Keep it simple
 
 [Espresso setup and workflow](coffee/espresso.md) · [Recipe template](templates/recipe.md)
 
+## Cocktails
+
+| Recipe | Status |
+| --- | --- |
+| [Lavender French 75](cocktails/lavender-french-75.md) | Imported; tasting not confirmed |
+
 ## Conventions
 
 - Record ingredient weights in grams when practical.
