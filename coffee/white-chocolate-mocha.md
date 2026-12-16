@@ -17,6 +17,6 @@ Flavor target: Starbucks white chocolate mocha with two pumps of white mocha sau
 
 1. Pull a double espresso using the [espresso workflow](espresso.md).
 2. Stir the sauce into the hot espresso until combined.
-3. Automatically steam the milk: temperature 2/3, foam 1/3.
+3. Use the [automatic milk steaming method](espresso.md#automatic-milk-steaming), starting with temperature 2/3 and foam 1/3 and the wand near the pitcher wall. Manual steaming is optional.
 4. Tap and swirl the pitcher, then pour into the espresso mixture.
 5. Taste and adjust sauce by 5 g in subsequent cups. Record the preferred brand and amount after testing.
